@@ -14,6 +14,3 @@ The project allows users to register with their email, log in, and retrieve prev
 - ✅ MySQL database integration  
 
 ---
-
-## 🏗️ Project Structure
-
